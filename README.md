@@ -10,13 +10,12 @@ built with the same tools as the software it describes.
 
 ### 🌱 Bryo Studio
 
-Outside work, I make games, mobile apps, and other software as
-[**Bryo Studio**](https://bryostudio.com): small software, grown slowly. It's named
-for bryophytes, the mosses that grow quietly on stones by rivers.
+Outside work, I'm [**Bryo Studio**](https://bryostudio.com): one person making games and
+tools I wanted to exist.
 
 | Project | What it is |
 | --- | --- |
-| [**Pizza Ambulance**](https://bryostudio.com/pizza-ambulance/) | The studio's first game: ride a bicycle across a hilly town with a tower of pizzas on the back, and get them there hot and whole. Made with Godot, coming to Android first. |
+| [**Pizza Ambulance**](https://bryostudio.com/pizza-ambulance/) | The studio's first game: ride a bicycle across a hilly town with a tower of pizzas on the back, and get them there whole. Made with Godot, coming to Android first. |
 | [**Ascribe**](https://github.com/ascribed-dev/ascribe) | Documentation as code: a markup language, a checker, and a compiler that outputs a website, Markdown, and JSON. Written in Rust, free and open source. [ascribed-dev.com](https://ascribed-dev.com) |
 | [**bryostudio.com**](https://github.com/KyleBlankRollins/bryostudio) | The studio's site, built with Astro, with a pixel riverbank where moss slowly grows over the stones. |
 
